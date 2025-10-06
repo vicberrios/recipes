@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Thanksgiving Recipes</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fff8f0;
+    margin: 0;
+    padding: 0 20px;
+    color: #4b3b2b;
+  }
+
+  header {
+    text-align: center;
+    padding: 40px 0 20px;
+    border-bottom: 2px solid #d2691e;
+  }
+
+  header h1 {
+    font-size: 3rem;
+    margin-bottom: 5px;
+  }
+
+  header p {
+    font-size: 1.2rem;
+    color: #a0522d;
+  }
+
+  .recipes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 30px 0;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .recipe-card {
+    background: #fff3e0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(210, 105, 30, 0.3);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .recipe-image {
+    background: #d2691e;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+
+  .recipe-content {
+    padding: 15px 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .recipe-content h2 {
+    margin: 0 0 10px;
+    font-size: 1.5rem;
+    color: #8b4513;
+  }
+
+  .recipe-content p {
+    flex-grow: 1;
+    font-size: 1rem;
+    line-height: 1.4;
+    margin-bottom: 15px;
+  }
+
+  .btn {
+    background-color: #d2691e;
+    color: white;
+    border: none;
+    padding: 10px 0;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    user-select: none;
+  }
+
+  .btn:hover {
+    background-color: #a0522d;
+  }
+
+  @media (max-width: 480px) {
+    header h1 {
+      font-size: 2rem;
+    }
+
+    .recipe-content h2 {
+      font-size: 1.2rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Thanksgiving Recipes</h1>
+  <p>Delicious dishes to celebrate your feast</p>
+</header>
+
+<main class="recipes-container">
+  <article class="recipe-card">
+    <div class="recipe-image">Roast Turkey</div>
+    <div class="recipe-content">
+      <h2>Classic Roast Turkey</h2>
+      <p>Juicy and golden turkey roasted with herbs and butter, perfect as the centerpiece for your Thanksgiving table.</p>
+      <button class="btn">View Recipe</button>
+    </div>
+  </article>
+
+  <article class="recipe-card">
+    <div class="recipe-image">Pumpkin Pie</div>
+    <div class="recipe-content">
+      <h2>Pumpkin Pie</h2>
+      <p>A creamy and spiced pumpkin filling baked inside a flaky crust — a timeless Thanksgiving dessert.</p>
+      <button class="btn">View Recipe</button>
+    </div>
+  </article>
+
+  <article class="recipe-card">
+    <div class="recipe-image">Stuffing</div>
+    <div class="recipe-content">
+      <h2>Herb Stuffing</h2>
+      <p>Fluffy bread cubes tossed with savory herbs, onions, and celery, baked to crispy perfection.</p>
+      <button class="btn">View Recipe</button>
+    </div>
+  </article>
+
+  <article class="recipe-card">
+    <div class="recipe-image">Cranberry Sauce</div>
+    <div class="recipe-content">
+      <h2>Homemade Cranberry Sauce</h2>
+      <p>Tangy and sweet sauce made with fresh cranberries and orange zest, the perfect complement to turkey.</p>
+      <button class="btn">View Recipe</button>
+    </div>
+  </article>
+
+  <article class="recipe-card">
+    <div class="recipe-image">Green Beans</div>
+    <div class="recipe-content">
+      <h2>Green Bean Casserole</h2>
+      <p>Classic creamy casserole topped with crispy fried onions for a savory side dish everyone loves.</p>
+      <button class="btn">View Recipe</button>
+    </div>
+  </article>
+</main>
+
+</body>
+</html>
